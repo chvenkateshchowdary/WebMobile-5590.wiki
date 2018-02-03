@@ -1,4 +1,4 @@
-Lab Assignment 1
+# Lab Assignment 1
 
 ## Index page with various courses and Semesters.
 ![](https://github.com/chvenkateshchowdary/WebMobile/blob/master/lab%20assgnmts/Lab%20Assignment%201/Documentation/Screenshots/Screenshot%20(8).png)
