@@ -14,8 +14,13 @@
 ![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Lab%20Assignment%202/Documentation/Screenshot%20(25).png)
 # Part 2
 # TIC TAC TOE Game
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Lab%20Assignment%202/Documentation/Screenshot%20(15).png)
 ## Game Starts or for New Game
-## Player won the Match
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Lab%20Assignment%202/Documentation/Screenshot%20(16).png)
+## Player X won
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Lab%20Assignment%202/Documentation/Screenshot%20(17).png)
+## Player O won
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Lab%20Assignment%202/Documentation/Screenshot%20(18).png)
 ## When Match is a TIE!
-
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Lab%20Assignment%202/Documentation/Screenshot%20(19).png)
  
