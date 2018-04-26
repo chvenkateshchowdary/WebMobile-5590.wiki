@@ -12,3 +12,13 @@
 ![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/StepCounter1.PNG)
 ![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/StepCounter2.PNG)
 ![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/StepCounter3.PNG)
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/Face%20detection%200.PNG)
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/Face%20detection%201.PNG)
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/Facetrack%20camera.PNG)
+## Code
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/Step1.PNG)
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/Step2.PNG)
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/Step3.PNG)
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/FD1.PNG)
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/FD2.PNG)
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/FD3.PNG)
