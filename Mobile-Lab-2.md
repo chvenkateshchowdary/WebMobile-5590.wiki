@@ -9,3 +9,6 @@
 * This program uses the camera sensor and internal API to detect the status of the eyes and detects the smile on the face.
 * The application detects the status of the eyes whether they are closed or not. It also detects the smile on the face.
 ## Screenshots
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/StepCounter1.PNG)
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/StepCounter2.PNG)
+![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/lab%20assgnmts/Mobile%20Lab%202/Documentation/StepCounter3.PNG)
