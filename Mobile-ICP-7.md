@@ -7,5 +7,5 @@
 ![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/Mobile%20ICP/Mobile%20ICP%207/Documentation/APK1.PNG)
 # APK generation step 2
 ![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/Mobile%20ICP/Mobile%20ICP%207/Documentation/APK2.PNG)
-# Hence the generated Calender APK file
+# Hence the generated Calendar APK file
 ![](https://github.com/chvenkateshchowdary/WebMobile-5590/blob/master/Mobile%20ICP/Mobile%20ICP%207/Documentation/APK3.PNG)
